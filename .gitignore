@@ -1,0 +1,7 @@
+node_modules
+dist
+/fanfic
+/52shuku
+src/entries
+.DS_Store
+*.local

@@ -1,0 +1,127 @@
+:root {
+  color-scheme: light;
+}
+
+.home {
+  min-height: 100vh;
+  background:
+    radial-gradient(1200px 400px at 10% -10%, #f0fdfa 0%, transparent 55%),
+    radial-gradient(900px 360px at 100% 0%, #fff1f2 0%, transparent 50%),
+    #ffffff;
+  color: #1e293b;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+.home-wrap {
+  width: min(920px, calc(100% - 28px));
+  margin: 0 auto;
+  padding: 28px 0 48px;
+}
+
+.home-hero {
+  padding: 22px 20px 20px;
+  border: 1px solid #e2e8f0;
+  border-radius: 24px;
+  background: #ffffff;
+  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.05);
+}
+
+.home-kicker {
+  display: inline-block;
+  margin: 0 0 10px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: #f8fafc;
+  color: #64748b;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.home h1 {
+  margin: 0;
+  font-size: clamp(2rem, 8vw, 3rem);
+  line-height: 1.05;
+  letter-spacing: -0.03em;
+}
+
+.home-lead {
+  margin: 10px 0 0;
+  color: #475569;
+  font-size: 1rem;
+  line-height: 1.55;
+}
+
+.home-section {
+  margin-top: 22px;
+  padding: 18px 16px 8px;
+  border: 1px solid #e2e8f0;
+  border-radius: 22px;
+  background: #ffffff;
+}
+
+.home-section h2 {
+  margin: 0 0 14px;
+  font-size: 1.25rem;
+}
+
+.home-group {
+  margin: 0 0 16px;
+}
+
+.home-group h3 {
+  margin: 0 0 8px;
+  color: #334155;
+  font-size: 0.92rem;
+  font-weight: 700;
+}
+
+.home-list {
+  display: grid;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.home-list a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 14px;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  background: #f8fafc;
+  color: #0f172a;
+  text-decoration: none;
+  font-weight: 650;
+}
+
+.home-list a:hover,
+.home-list a:focus-visible {
+  border-color: #94a3b8;
+  background: #ffffff;
+}
+
+.home-list span {
+  color: #94a3b8;
+  font-weight: 700;
+}
+
+@media (min-width: 720px) {
+  .home-wrap {
+    padding-top: 40px;
+  }
+
+  .home-hero,
+  .home-section {
+    padding-left: 24px;
+    padding-right: 24px;
+  }
+
+  .home-list {
+    grid-template-columns: 1fr 1fr;
+  }
+}

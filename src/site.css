@@ -1,0 +1,34 @@
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: #ffffff;
+  color: #1a1a1a;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.canvas-page {
+  min-height: 100vh;
+}
+
+.arsip-back {
+  display: inline-block;
+  margin: 10px 12px 0;
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: #ffffff;
+  color: #334155;
+  border: 1px solid #dbe3ee;
+  font: 600 13px/1.3 system-ui, -apple-system, "Segoe UI", sans-serif;
+  text-decoration: none;
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.06);
+}
+
+.arsip-back:hover,
+.arsip-back:focus-visible {
+  color: #0f172a;
+  border-color: #94a3b8;
+}
