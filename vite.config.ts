@@ -38,7 +38,7 @@ function pageInputs(): Record<string, string> {
 }
 
 export default defineConfig({
-  base: "/arsipropzten/",
+  base: "/ropzten-arsip/",
   plugins: [react()],
   resolve: {
     alias: {
