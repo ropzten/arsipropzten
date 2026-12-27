@@ -2,7 +2,7 @@ import { Page, useState, useEffect, useMemo, useRef, type CSSProperties, type Ch
 
 const TITLE = "Cari Novel Mirip · 52shuku GL";
 const SUMMARY = "Tempel link novel 52shuku (atau ketik judul/penulis) untuk menemukan novel GL yang paling mirip dari katalog 10.225 novel.";
-const HOME_URL = "/arsipropzten/52shuku/52shuku-beranda/";
+const HOME_URL = "/ropzten-arsip/52shuku/52shuku-beranda/";
 const SITE = "https://www.52shuku.net/gl/";
 const INK = "#1f3b3a";
 const PAPER = "#fbfefd";

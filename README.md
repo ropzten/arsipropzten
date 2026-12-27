@@ -2,7 +2,7 @@
 
 Situs statis GitHub Pages untuk katalog fanfic GL dan novel 52shuku.
 
-URL: https://ropzten.github.io/arsipropzten/
+URL: https://ropzten.github.io/ropzten-arsip/
 
 ## Pengembangan
 
@@ -25,4 +25,4 @@ npm run preview
 3. Jika grupnya baru, tambahkan juga di `manifest.groups` dan, bila perlu, seksi baru di `manifest.home.sections`.
 4. Jalankan `npm run build`. Skrip `prepare:pages` membuat HTML dan entry untuk setiap halaman di manifest.
 
-Tautan antarhalaman memakai path situs, misalnya `/arsipropzten/52shuku/52shuku-rak-01/`.
+Tautan antarhalaman memakai path situs, misalnya `/ropzten-arsip/52shuku/52shuku-rak-01/`.
